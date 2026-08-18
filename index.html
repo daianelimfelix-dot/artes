@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Loja de artes editáveis no Canva para redes sociais, convites, negócios e eventos." />
+  <title>Studio Edita — Artes editáveis no Canva</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Studio Edita - início">
+      <span class="brand-mark">SE</span>
+      <span>Studio Edita</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Navegação principal">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#vantagens">Vantagens</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+    <button class="cart-button" id="openCart" type="button" aria-label="Abrir carrinho">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.1 9.4a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.5L20 7H7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="19" r="1.4" fill="currentColor"/><circle cx="18" cy="19" r="1.4" fill="currentColor"/></svg>
+      <span>Carrinho</span>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <h1>Artes bonitas, prontas para você editar no Canva.</h1>
+        <p>Escolha seu modelo, personalize textos e cores em poucos minutos e publique com aparência profissional.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#catalogo">Ver artes disponíveis</a>
+          <a class="btn btn-secondary" href="#como-funciona">Como funciona</a>
+        </div>
+        <div class="trust-row" aria-label="Benefícios rápidos">
+          <span>✓ Acesso imediato</span>
+          <span>✓ 100% editável</span>
+          <span>✓ Sem instalar programas</span>
+        </div>
+      </div>
+      <div class="hero-showcase" aria-label="Prévia de modelos">
+        <div class="mockup mockup-a">
+          <div class="mockup-label">SOCIAL MEDIA</div>
+          <strong>Nova coleção</strong>
+          <span>Conteúdo elegante para sua marca</span>
+          <div class="mockup-button">COMPRE AGORA</div>
+        </div>
+        <div class="mockup mockup-b">
+          <div class="mockup-label">CONVITE</div>
+          <strong>Marina<br>& Gabriel</strong>
+          <span>18 · 10 · 2026</span>
+        </div>
+        <div class="mockup mockup-c">
+          <div class="mockup-label">BEAUTY</div>
+          <strong>Agenda<br>aberta</strong>
+          <span>Reserve seu horário</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog" id="catalogo">
+      <div class="section-heading">
+        <div>
+          <h2>Encontre a arte certa</h2>
+          <p>Modelos pensados para vender, comunicar e encantar.</p>
+        </div>
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16.5 16.5 4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <input id="searchInput" type="search" placeholder="Buscar por nome ou categoria" />
+        </label>
+      </div>
+
+      <div class="filters" id="filters" aria-label="Filtros de categoria"></div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>Nenhuma arte encontrada com esse filtro.</p>
+    </section>
+
+    <section class="how-it-works" id="como-funciona">
+      <div class="section-heading narrow">
+        <div>
+          <h2>Do pagamento à edição em poucos passos</h2>
+          <p>O fluxo foi desenhado para uma compra simples e entrega digital imediata.</p>
+        </div>
+      </div>
+      <div class="steps">
+        <article>
+          <span class="step-number">01</span>
+          <h3>Escolha seu modelo</h3>
+          <p>Veja as prévias, os formatos incluídos e selecione a arte que combina com seu objetivo.</p>
+        </article>
+        <article>
+          <span class="step-number">02</span>
+          <h3>Finalize a compra</h3>
+          <p>Adicione ao carrinho e conclua o pedido. O checkout desta versão é demonstrativo.</p>
+        </article>
+        <article>
+          <span class="step-number">03</span>
+          <h3>Edite no Canva</h3>
+          <p>Após a confirmação, o cliente recebe o botão de acesso ao template e pode personalizar tudo.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="benefits" id="vantagens">
+      <div class="benefit-visual">
+        <div class="poster poster-back">Minimal<br>Business</div>
+        <div class="poster poster-front">Sua marca<br>mais bonita.</div>
+      </div>
+      <div class="benefit-copy">
+        <h2>Você vende o design. O cliente personaliza.</h2>
+        <p>Ideal para social media, festas, profissionais autônomos, lojas, restaurantes e qualquer negócio que precise de material visual rápido e bonito.</p>
+        <ul>
+          <li><strong>Economia de tempo:</strong> modelos prontos para uso.</li>
+          <li><strong>Fácil personalização:</strong> textos, fotos, cores e elementos.</li>
+          <li><strong>Entrega digital:</strong> nada de estoque físico ou frete.</li>
+          <li><strong>Escalável:</strong> o mesmo produto pode ser vendido várias vezes.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="section-heading narrow">
+        <div>
+          <h2>Dúvidas frequentes</h2>
+          <p>Informações importantes antes da compra.</p>
+        </div>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>Preciso ter Canva Pro?</summary>
+          <p>Não necessariamente. Você pode cadastrar produtos feitos apenas com recursos gratuitos do Canva ou informar quando algum elemento Pro for utilizado.</p>
+        </details>
+        <details>
+          <summary>Como o cliente recebe o arquivo?</summary>
+          <p>Na versão demonstrativa, o link é exibido após a finalização. Em produção, ele pode ser liberado automaticamente após a confirmação do pagamento.</p>
+        </details>
+        <details>
+          <summary>Posso vender convites, posts, cardápios e outros formatos?</summary>
+          <p>Sim. O catálogo é flexível e aceita qualquer tipo de arte digital. Basta alterar os produtos no arquivo <code>app.js</code>.</p>
+        </details>
+        <details>
+          <summary>Posso integrar Pix ou Mercado Pago?</summary>
+          <p>Sim. O checkout atual é visual e demonstrativo, mas a estrutura pode ser conectada a um gateway real como Mercado Pago, Stripe ou outro provedor.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div>
+        <h2>Design que vende, edição que qualquer pessoa consegue fazer.</h2>
+        <p>Monte um catálogo, divulgue sua loja e transforme suas artes em produtos digitais.</p>
+      </div>
+      <a class="btn btn-light" href="#catalogo">Explorar catálogo</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <span class="brand-mark">SE</span>
+      <div>
+        <strong>Studio Edita</strong>
+        <p>Artes editáveis no Canva.</p>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#faq">Dúvidas</a>
+    </div>
+    <p class="copyright">© 2026 Studio Edita. Layout demonstrativo.</p>
+  </footer>
+
+  <div class="overlay" id="overlay" hidden></div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Carrinho de compras">
+    <div class="drawer-header">
+      <div>
+        <span class="drawer-kicker">Seu pedido</span>
+        <h2>Carrinho</h2>
+      </div>
+      <button class="icon-button" id="closeCart" type="button" aria-label="Fechar carrinho">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty">
+      <div class="empty-icon">♡</div>
+      <strong>Seu carrinho está vazio</strong>
+      <p>Escolha uma arte e adicione ao pedido.</p>
+    </div>
+    <div class="cart-footer" id="cartFooter" hidden>
+      <div class="cart-total"><span>Total</span><strong id="cartTotal">R$ 0,00</strong></div>
+      <button class="btn btn-primary btn-block" id="checkoutButton" type="button">Finalizar compra</button>
+      <small>Entrega digital • acesso após confirmação</small>
+    </div>
+  </aside>
+
+  <section class="modal product-modal" id="productModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="productModalTitle">
+    <button class="icon-button modal-close" data-close-modal type="button" aria-label="Fechar">×</button>
+    <div class="product-modal-image" id="productModalImage"></div>
+    <div class="product-modal-content">
+      <span class="product-category" id="productModalCategory"></span>
+      <h2 id="productModalTitle"></h2>
+      <p id="productModalDescription"></p>
+      <div class="product-meta" id="productModalMeta"></div>
+      <div class="product-price" id="productModalPrice"></div>
+      <button class="btn btn-primary btn-block" id="productModalAdd" type="button">Adicionar ao carrinho</button>
+    </div>
+  </section>
+
+  <section class="modal checkout-modal" id="checkoutModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <button class="icon-button modal-close" data-close-modal type="button" aria-label="Fechar">×</button>
+    <div class="checkout-content">
+      <span class="drawer-kicker">Checkout demonstrativo</span>
+      <h2 id="checkoutTitle">Finalize seu pedido</h2>
+      <p>Preencha os dados abaixo para simular a compra.</p>
+      <form id="checkoutForm">
+        <div class="field-grid">
+          <label>Nome completo<input type="text" name="name" required placeholder="Seu nome" /></label>
+          <label>E-mail<input type="email" name="email" required placeholder="voce@email.com" /></label>
+        </div>
+        <label>Forma de pagamento
+          <select name="payment" required>
+            <option value="pix">Pix</option>
+            <option value="card">Cartão de crédito</option>
+          </select>
+        </label>
+        <div class="checkout-summary" id="checkoutSummary"></div>
+        <button class="btn btn-primary btn-block" type="submit">Simular pagamento</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="modal success-modal" id="successModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="successTitle">
+    <button class="icon-button modal-close" data-close-modal type="button" aria-label="Fechar">×</button>
+    <div class="success-content">
+      <div class="success-check">✓</div>
+      <h2 id="successTitle">Pedido aprovado!</h2>
+      <p>Em uma loja real, estes botões seriam liberados somente após a confirmação do pagamento.</p>
+      <div class="download-links" id="downloadLinks"></div>
+      <button class="btn btn-secondary btn-block" data-close-modal type="button">Continuar comprando</button>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
